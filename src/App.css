@@ -1,0 +1,19 @@
+h1 { 
+  font-weight: 700;
+  margin: 10px;
+}
+input {
+  width:100%;
+}
+.item-container {
+
+  text-align: left;
+}
+.vs-Row {
+  margin: 7px 3px;
+
+}
+.vs-btn {
+  min-width: 80px;
+
+}
